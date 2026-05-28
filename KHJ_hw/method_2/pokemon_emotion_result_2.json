@@ -1,0 +1,702 @@
+[
+  {
+    "name": "Staryu",
+    "poke_type": "Water",
+    "flavor_text": "If its body is torn, it can grow back if the red core remains. The core flashes at midnight.",
+    "emotion": "approval",
+    "emotion_score": 0.0445
+  },
+  {
+    "name": "Flareon",
+    "poke_type": "Fire",
+    "flavor_text": "When storing thermal energy in its body, its temperature could soar to over 1600 degrees.",
+    "emotion": "approval",
+    "emotion_score": 0.0787
+  },
+  {
+    "name": "Wartortle",
+    "poke_type": "Water",
+    "flavor_text": "Often hides in water to stalk unwary prey. For swimming fast, it moves its ears to maintain balance.",
+    "emotion": "approval",
+    "emotion_score": 0.0336
+  },
+  {
+    "name": "Magikarp",
+    "poke_type": "Water",
+    "flavor_text": "In the distant past, it was somewhat stronger than the horribly weak descendants that exist today.",
+    "emotion": "approval",
+    "emotion_score": 0.2081
+  },
+  {
+    "name": "Lickitung",
+    "poke_type": "Normal",
+    "flavor_text": "Its tongue can be extended like a chameleon's. It leaves a tingling sensation when it licks enemies.",
+    "emotion": "approval",
+    "emotion_score": 0.0353
+  },
+  {
+    "name": "Seaking",
+    "poke_type": "Water",
+    "flavor_text": "In the autumn spawning season, they can be seen swimming powerfully up rivers and creeks.",
+    "emotion": "approval",
+    "emotion_score": 0.143
+  },
+  {
+    "name": "Machoke",
+    "poke_type": "Fighting",
+    "flavor_text": "Its muscular body is so powerful, it must wear a power save belt to be able to regulate its motions.",
+    "emotion": "admiration",
+    "emotion_score": 0.8876
+  },
+  {
+    "name": "Lapras",
+    "poke_type": "Water",
+    "flavor_text": "A POKéMON that has been over­ hunted almost to extinction. It can ferry people across the water.",
+    "emotion": "approval",
+    "emotion_score": 0.0287
+  },
+  {
+    "name": "Blastoise",
+    "poke_type": "Water",
+    "flavor_text": "A brutal POKéMON with pressurized water jets on its shell. They are used for high speed tackles.",
+    "emotion": "approval",
+    "emotion_score": 0.0542
+  },
+  {
+    "name": "Seadra",
+    "poke_type": "Water",
+    "flavor_text": "Capable of swim­ ming backwards by rapidly flapping its wing-like pectoral fins and stout tail.",
+    "emotion": "approval",
+    "emotion_score": 0.0595
+  },
+  {
+    "name": "Nidoking",
+    "poke_type": "Poison",
+    "flavor_text": "It uses its powerful tail in battle to smash, constrict, then break the prey's bones.",
+    "emotion": "approval",
+    "emotion_score": 0.024
+  },
+  {
+    "name": "Charmander",
+    "poke_type": "Fire",
+    "flavor_text": "Obviously prefers hot places. When it rains, steam is said to spout from the tip of its tail.",
+    "emotion": "approval",
+    "emotion_score": 0.1125
+  },
+  {
+    "name": "Drowzee",
+    "poke_type": "Psychic",
+    "flavor_text": "Puts enemies to sleep then eats their dreams. Occasionally gets sick from eating bad dreams.",
+    "emotion": "sadness",
+    "emotion_score": 0.4515
+  },
+  {
+    "name": "Raichu",
+    "poke_type": "Electric",
+    "flavor_text": "Its long tail serves as a ground to protect itself from its own high-voltage power.",
+    "emotion": "approval",
+    "emotion_score": 0.0803
+  },
+  {
+    "name": "Kingler",
+    "poke_type": "Water",
+    "flavor_text": "The large pincer has 10000 hp of crushing power. However, its huge size makes it unwieldy to use.",
+    "emotion": "disappointment",
+    "emotion_score": 0.2065
+  },
+  {
+    "name": "Snorlax",
+    "poke_type": "Normal",
+    "flavor_text": "Very lazy. Just eats and sleeps. As its rotund bulk builds, it becomes steadily more slothful.",
+    "emotion": "annoyance",
+    "emotion_score": 0.1538
+  },
+  {
+    "name": "Charmeleon",
+    "poke_type": "Fire",
+    "flavor_text": "When it swings its burning tail, it elevates the temperature to unbearably high levels.",
+    "emotion": "approval",
+    "emotion_score": 0.0254
+  },
+  {
+    "name": "Ninetales",
+    "poke_type": "Fire",
+    "flavor_text": "Very smart and very vengeful. Grabbing one of its many tails could result in a 1000-year curse.",
+    "emotion": "admiration",
+    "emotion_score": 0.826
+  },
+  {
+    "name": "Golduck",
+    "poke_type": "Water",
+    "flavor_text": "Often seen swim­ ming elegantly by lake shores. It is often mistaken for the Japanese monster, Kappa.",
+    "emotion": "realization",
+    "emotion_score": 0.0921
+  },
+  {
+    "name": "Horsea",
+    "poke_type": "Water",
+    "flavor_text": "Known to shoot down flying bugs with precision blasts of ink from the surface of the water.",
+    "emotion": "approval",
+    "emotion_score": 0.0382
+  },
+  {
+    "name": "Jigglypuff",
+    "poke_type": "Normal",
+    "flavor_text": "When its huge eyes light up, it sings a mysteriously soothing melody that lulls its enemies to sleep.",
+    "emotion": "joy",
+    "emotion_score": 0.3227
+  },
+  {
+    "name": "Electabuzz",
+    "poke_type": "Electric",
+    "flavor_text": "Normally found near power plants, they can wander away and cause major blackouts in cities.",
+    "emotion": "realization",
+    "emotion_score": 0.0479
+  },
+  {
+    "name": "Venusaur",
+    "poke_type": "Grass",
+    "flavor_text": "The plant blooms when it is absorbing solar energy. It stays on the move to seek sunlight.",
+    "emotion": "approval",
+    "emotion_score": 0.0398
+  },
+  {
+    "name": "Spearow",
+    "poke_type": "Normal",
+    "flavor_text": "It flaps its small wings busily to fly. Using its beak, it searches in grass for prey.",
+    "emotion": "approval",
+    "emotion_score": 0.0171
+  },
+  {
+    "name": "Onix",
+    "poke_type": "Rock",
+    "flavor_text": "As it grows, the stone portions of its body harden to become similar to a diamond, but colored black.",
+    "emotion": "approval",
+    "emotion_score": 0.0507
+  },
+  {
+    "name": "Hitmonchan",
+    "poke_type": "Fighting",
+    "flavor_text": "While apparently doing nothing, it fires punches in lightning fast volleys that are impossible to see.",
+    "emotion": "annoyance",
+    "emotion_score": 0.0417
+  },
+  {
+    "name": "Cubone",
+    "poke_type": "Ground",
+    "flavor_text": "Because it never removes its skull helmet, no one has ever seen this POKéMON's real face.",
+    "emotion": "approval",
+    "emotion_score": 0.0237
+  },
+  {
+    "name": "Shellder",
+    "poke_type": "Water",
+    "flavor_text": "Its hard shell repels any kind of attack. It is vulnerable only when its shell is open.",
+    "emotion": "approval",
+    "emotion_score": 0.136
+  },
+  {
+    "name": "Kangaskhan",
+    "poke_type": "Normal",
+    "flavor_text": "The infant rarely ventures out of its mother's protective pouch until it is 3 years old.",
+    "emotion": "realization",
+    "emotion_score": 0.0478
+  },
+  {
+    "name": "Electrode",
+    "poke_type": "Electric",
+    "flavor_text": "It stores electric energy under very high pressure. It often explodes with little or no provocation.",
+    "emotion": "approval",
+    "emotion_score": 0.0373
+  },
+  {
+    "name": "Pikachu",
+    "poke_type": "Electric",
+    "flavor_text": "When several of these POKéMON gather, their electricity could build and cause lightning storms.",
+    "emotion": "approval",
+    "emotion_score": 0.0378
+  },
+  {
+    "name": "Persian",
+    "poke_type": "Normal",
+    "flavor_text": "Although its fur has many admirers, it is tough to raise as a pet because of its fickle meanness.",
+    "emotion": "admiration",
+    "emotion_score": 0.2356
+  },
+  {
+    "name": "Ditto",
+    "poke_type": "Normal",
+    "flavor_text": "Capable of copying an enemy's genetic code to instantly transform itself into a duplicate of the enemy.",
+    "emotion": "approval",
+    "emotion_score": 0.0975
+  },
+  {
+    "name": "Articuno",
+    "poke_type": "Ice",
+    "flavor_text": "A legendary bird POKéMON that is said to appear to doomed people who are lost in icy mountains.",
+    "emotion": "realization",
+    "emotion_score": 0.0297
+  },
+  {
+    "name": "Vaporeon",
+    "poke_type": "Water",
+    "flavor_text": "Lives close to water. Its long tail is ridged with a fin which is often mistaken for a mermaid's.",
+    "emotion": "approval",
+    "emotion_score": 0.0373
+  },
+  {
+    "name": "Bulbasaur",
+    "poke_type": "Grass",
+    "flavor_text": "A strange seed was planted on its back at birth. The plant sprouts and grows with this POKéMON.",
+    "emotion": "approval",
+    "emotion_score": 0.0228
+  },
+  {
+    "name": "Farfetchd",
+    "poke_type": "Normal",
+    "flavor_text": "The sprig of green onions it holds is its weapon. It is used much like a metal sword.",
+    "emotion": "approval",
+    "emotion_score": 0.0597
+  },
+  {
+    "name": "Sandslash",
+    "poke_type": "Ground",
+    "flavor_text": "Curls up into a spiny ball when threatened. It can roll while curled up to attack or escape.",
+    "emotion": "approval",
+    "emotion_score": 0.029
+  },
+  {
+    "name": "Tentacruel",
+    "poke_type": "Water",
+    "flavor_text": "The tentacles are normally kept short. On hunts, they are extended to ensnare and immobilize prey.",
+    "emotion": "approval",
+    "emotion_score": 0.045
+  },
+  {
+    "name": "Gastly",
+    "poke_type": "Ghost",
+    "flavor_text": "Almost invisible, this gaseous POKéMON cloaks the target and puts it to sleep without notice.",
+    "emotion": "approval",
+    "emotion_score": 0.0236
+  },
+  {
+    "name": "Meowth",
+    "poke_type": "Normal",
+    "flavor_text": "It washes its face regularly to keep the coin on its forehead spotless. It doesn’t get along with Galarian Meowth.",
+    "emotion": "disapproval",
+    "emotion_score": 0.1216
+  },
+  {
+    "name": "Mr-mime",
+    "poke_type": "Psychic",
+    "flavor_text": "If interrupted while it is miming, it will slap around the offender with its broad hands.",
+    "emotion": "annoyance",
+    "emotion_score": 0.0278
+  },
+  {
+    "name": "Kakuna",
+    "poke_type": "Bug",
+    "flavor_text": "Almost incapable of moving, this POKéMON can only harden its shell to protect itself from predators.",
+    "emotion": "approval",
+    "emotion_score": 0.0471
+  },
+  {
+    "name": "Bellsprout",
+    "poke_type": "Grass",
+    "flavor_text": "A carnivorous POKéMON that traps and eats bugs. It uses its root feet to soak up needed moisture.",
+    "emotion": "approval",
+    "emotion_score": 0.0195
+  },
+  {
+    "name": "Nidoran-f",
+    "poke_type": "Poison",
+    "flavor_text": "Although small, its venomous barbs render this POKéMON dangerous. The female has smaller horns.",
+    "emotion": "fear",
+    "emotion_score": 0.3199
+  },
+  {
+    "name": "Eevee",
+    "poke_type": "Normal",
+    "flavor_text": "Its genetic code is irregular. It may mutate if it is exposed to radiation from element STONEs.",
+    "emotion": "approval",
+    "emotion_score": 0.0729
+  },
+  {
+    "name": "Charizard",
+    "poke_type": "Fire",
+    "flavor_text": "Spits fire that is hot enough to melt boulders. Known to cause forest fires unintentionally.",
+    "emotion": "approval",
+    "emotion_score": 0.0626
+  },
+  {
+    "name": "Gengar",
+    "poke_type": "Ghost",
+    "flavor_text": "Under a full moon, this POKéMON likes to mimic the shadows of people and laugh at their fright.",
+    "emotion": "amusement",
+    "emotion_score": 0.354
+  },
+  {
+    "name": "Starmie",
+    "poke_type": "Water",
+    "flavor_text": "Its central core glows with the seven colors of the rainbow. Some people value the core as a gem.",
+    "emotion": "admiration",
+    "emotion_score": 0.3901
+  },
+  {
+    "name": "Hitmonlee",
+    "poke_type": "Fighting",
+    "flavor_text": "When in a hurry, its legs lengthen progressively. It runs smoothly with extra long, loping strides.",
+    "emotion": "approval",
+    "emotion_score": 0.3551
+  },
+  {
+    "name": "Geodude",
+    "poke_type": "Rock",
+    "flavor_text": "Found in fields and mountains. Mistaking them for boulders, people often step or trip on them.",
+    "emotion": "approval",
+    "emotion_score": 0.0577
+  },
+  {
+    "name": "Grimer",
+    "poke_type": "Poison",
+    "flavor_text": "Appears in filthy areas. Thrives by sucking up polluted sludge that is pumped out of factories.",
+    "emotion": "disgust",
+    "emotion_score": 0.4145
+  },
+  {
+    "name": "Weedle",
+    "poke_type": "Bug",
+    "flavor_text": "Often found in forests, eating leaves. It has a sharp venomous stinger on its head.",
+    "emotion": "approval",
+    "emotion_score": 0.0336
+  },
+  {
+    "name": "Hypno",
+    "poke_type": "Psychic",
+    "flavor_text": "When it locks eyes with an enemy, it will use a mix of PSI moves such as HYPNOSIS and CONFUSION.",
+    "emotion": "approval",
+    "emotion_score": 0.025
+  },
+  {
+    "name": "Cloyster",
+    "poke_type": "Water",
+    "flavor_text": "When attacked, it launches its horns in quick volleys. Its innards have never been seen.",
+    "emotion": "approval",
+    "emotion_score": 0.0354
+  },
+  {
+    "name": "Mew",
+    "poke_type": "Psychic",
+    "flavor_text": "So rare that it is still said to be a mirage by many experts. Only a few people have seen it worldwide.",
+    "emotion": "disapproval",
+    "emotion_score": 0.128
+  },
+  {
+    "name": "Primeape",
+    "poke_type": "Fighting",
+    "flavor_text": "Always furious and tenacious to boot. It will not abandon chasing its quarry until it is caught.",
+    "emotion": "anger",
+    "emotion_score": 0.0846
+  },
+  {
+    "name": "Pinsir",
+    "poke_type": "Bug",
+    "flavor_text": "If it fails to crush the victim in its pincers, it will swing it around and toss it hard.",
+    "emotion": "approval",
+    "emotion_score": 0.0163
+  },
+  {
+    "name": "Dewgong",
+    "poke_type": "Water",
+    "flavor_text": "Stores thermal energy in its body. Swims at a steady 8 knots even in intensely cold waters.",
+    "emotion": "approval",
+    "emotion_score": 0.038
+  },
+  {
+    "name": "Parasect",
+    "poke_type": "Bug",
+    "flavor_text": "A host-parasite pair in which the parasite mushroom has taken over the host bug. Prefers damp places.",
+    "emotion": "approval",
+    "emotion_score": 0.0325
+  },
+  {
+    "name": "Dugtrio",
+    "poke_type": "Ground",
+    "flavor_text": "A team of DIGLETT triplets. It triggers huge earthquakes by burrowing 60 miles underground.",
+    "emotion": "approval",
+    "emotion_score": 0.0373
+  },
+  {
+    "name": "Muk",
+    "poke_type": "Poison",
+    "flavor_text": "Thickly covered with a filthy, vile sludge. It is so toxic, even its footprints contain poison.",
+    "emotion": "disgust",
+    "emotion_score": 0.8022
+  },
+  {
+    "name": "Dragonair",
+    "poke_type": "Dragon",
+    "flavor_text": "A mystical POKéMON that exudes a gentle aura. Has the ability to change climate conditions.",
+    "emotion": "approval",
+    "emotion_score": 0.3888
+  },
+  {
+    "name": "Magneton",
+    "poke_type": "Electric",
+    "flavor_text": "Formed by several MAGNEMITEs linked together. They frequently appear when sunspots flare up.",
+    "emotion": "approval",
+    "emotion_score": 0.0314
+  },
+  {
+    "name": "Paras",
+    "poke_type": "Bug",
+    "flavor_text": "Burrows to suck tree roots. The mushrooms on its back grow by draw­ ing nutrients from the bug host.",
+    "emotion": "approval",
+    "emotion_score": 0.0188
+  },
+  {
+    "name": "Rattata",
+    "poke_type": "Normal",
+    "flavor_text": "Bites anything when it attacks. Small and very quick, it is a common sight in many places.",
+    "emotion": "approval",
+    "emotion_score": 0.2384
+  },
+  {
+    "name": "Seel",
+    "poke_type": "Water",
+    "flavor_text": "The protruding horn on its head is very hard. It is used for bashing through thick ice.",
+    "emotion": "approval",
+    "emotion_score": 0.0537
+  },
+  {
+    "name": "Marowak",
+    "poke_type": "Ground",
+    "flavor_text": "The bone it holds is its key weapon. It throws the bone skillfully like a boomerang to KO targets.",
+    "emotion": "admiration",
+    "emotion_score": 0.3157
+  },
+  {
+    "name": "Victreebel",
+    "poke_type": "Grass",
+    "flavor_text": "Said to live in huge colonies deep in jungles, although no one has ever returned from there.",
+    "emotion": "realization",
+    "emotion_score": 0.0533
+  },
+  {
+    "name": "Fearow",
+    "poke_type": "Normal",
+    "flavor_text": "With its huge and magnificent wings, it can keep aloft without ever having to land for rest.",
+    "emotion": "admiration",
+    "emotion_score": 0.7817
+  },
+  {
+    "name": "Golem",
+    "poke_type": "Rock",
+    "flavor_text": "Its boulder-like body is extremely hard. It can easily withstand dynamite blasts without damage.",
+    "emotion": "approval",
+    "emotion_score": 0.3784
+  },
+  {
+    "name": "Poliwag",
+    "poke_type": "Water",
+    "flavor_text": "Its newly grown legs prevent it from running. It appears to prefer swimming than trying to stand.",
+    "emotion": "disapproval",
+    "emotion_score": 0.0502
+  },
+  {
+    "name": "Machop",
+    "poke_type": "Fighting",
+    "flavor_text": "Loves to build its muscles. It trains in all styles of martial arts to become even stronger.",
+    "emotion": "love",
+    "emotion_score": 0.9047
+  },
+  {
+    "name": "Slowpoke",
+    "poke_type": "Water",
+    "flavor_text": "Incredibly slow and dopey. It takes 5 seconds for it to feel pain when under attack.",
+    "emotion": "annoyance",
+    "emotion_score": 0.2906
+  },
+  {
+    "name": "Tentacool",
+    "poke_type": "Water",
+    "flavor_text": "Drifts in shallow seas. Anglers who hook them by accident are often punished by its stinging acid.",
+    "emotion": "annoyance",
+    "emotion_score": 0.0561
+  },
+  {
+    "name": "Tauros",
+    "poke_type": "Normal",
+    "flavor_text": "When it targets an enemy, it charges furiously while whipping its body with its long tails.",
+    "emotion": "approval",
+    "emotion_score": 0.0276
+  },
+  {
+    "name": "Mewtwo",
+    "poke_type": "Psychic",
+    "flavor_text": "It was created by a scientist after years of horrific gene splicing and DNA engineering experiments.",
+    "emotion": "fear",
+    "emotion_score": 0.0923
+  },
+  {
+    "name": "Sandshrew",
+    "poke_type": "Ground",
+    "flavor_text": "Burrows deep underground in arid locations far from water. It only emerges to hunt for food.",
+    "emotion": "approval",
+    "emotion_score": 0.037
+  },
+  {
+    "name": "Slowbro",
+    "poke_type": "Water",
+    "flavor_text": "The SHELLDER that is latched onto SLOWPOKE's tail is said to feed on the host's left over scraps.",
+    "emotion": "approval",
+    "emotion_score": 0.0159
+  },
+  {
+    "name": "Jolteon",
+    "poke_type": "Electric",
+    "flavor_text": "It accumulates negative ions in the atmosphere to blast out 10000- volt lightning bolts.",
+    "emotion": "approval",
+    "emotion_score": 0.0177
+  },
+  {
+    "name": "Moltres",
+    "poke_type": "Fire",
+    "flavor_text": "Known as the legendary bird of fire. Every flap of its wings creates a dazzling flash of flames.",
+    "emotion": "admiration",
+    "emotion_score": 0.9058
+  },
+  {
+    "name": "Graveler",
+    "poke_type": "Rock",
+    "flavor_text": "Rolls down slopes to move. It rolls over any obstacle without slowing or changing its direction.",
+    "emotion": "approval",
+    "emotion_score": 0.0225
+  },
+  {
+    "name": "Metapod",
+    "poke_type": "Bug",
+    "flavor_text": "This POKéMON is vulnerable to attack while its shell is soft, exposing its weak and tender body.",
+    "emotion": "fear",
+    "emotion_score": 0.0322
+  },
+  {
+    "name": "Haunter",
+    "poke_type": "Ghost",
+    "flavor_text": "Because of its ability to slip through block walls, it is said to be from an­ other dimension.",
+    "emotion": "approval",
+    "emotion_score": 0.1163
+  },
+  {
+    "name": "Nidorina",
+    "poke_type": "Poison",
+    "flavor_text": "The female's horn develops slowly. Prefers physical attacks such as clawing and biting.",
+    "emotion": "approval",
+    "emotion_score": 0.0494
+  },
+  {
+    "name": "Kadabra",
+    "poke_type": "Psychic",
+    "flavor_text": "It emits special alpha waves from its body that induce headaches just by being close by.",
+    "emotion": "approval",
+    "emotion_score": 0.0572
+  },
+  {
+    "name": "Mankey",
+    "poke_type": "Fighting",
+    "flavor_text": "Extremely quick to anger. It could be docile one moment then thrashing away the next instant.",
+    "emotion": "anger",
+    "emotion_score": 0.2423
+  },
+  {
+    "name": "Voltorb",
+    "poke_type": "Electric",
+    "flavor_text": "Usually found in power plants. Easily mistaken for a POKé BALL, they have zapped many people.",
+    "emotion": "approval",
+    "emotion_score": 0.045
+  },
+  {
+    "name": "Oddish",
+    "poke_type": "Grass",
+    "flavor_text": "During the day, it keeps its face buried in the ground. At night, it wanders around sowing its seeds.",
+    "emotion": "approval",
+    "emotion_score": 0.0322
+  },
+  {
+    "name": "Pidgeot",
+    "poke_type": "Normal",
+    "flavor_text": "When hunting, it skims the surface of water at high speed to pick off unwary prey such as MAGIKARP.",
+    "emotion": "approval",
+    "emotion_score": 0.0373
+  },
+  {
+    "name": "Wigglytuff",
+    "poke_type": "Normal",
+    "flavor_text": "The body is soft and rubbery. When angered, it will suck in air and inflate itself to an enormous size.",
+    "emotion": "approval",
+    "emotion_score": 0.0378
+  },
+  {
+    "name": "Omanyte",
+    "poke_type": "Rock",
+    "flavor_text": "Although long extinct, in rare cases, it can be genetically resurrected from fossils.",
+    "emotion": "approval",
+    "emotion_score": 0.1321
+  },
+  {
+    "name": "Psyduck",
+    "poke_type": "Water",
+    "flavor_text": "While lulling its enemies with its vacant look, this wily POKéMON will use psychokinetic powers.",
+    "emotion": "approval",
+    "emotion_score": 0.0674
+  },
+  {
+    "name": "Ponyta",
+    "poke_type": "Fire",
+    "flavor_text": "Its hooves are 10 times harder than diamonds. It can trample anything completely flat in little time.",
+    "emotion": "approval",
+    "emotion_score": 0.0759
+  },
+  {
+    "name": "Rhydon",
+    "poke_type": "Ground",
+    "flavor_text": "Protected by an armor-like hide, it is capable of living in molten lava of 3,600 degrees.",
+    "emotion": "approval",
+    "emotion_score": 0.1989
+  },
+  {
+    "name": "Zubat",
+    "poke_type": "Poison",
+    "flavor_text": "Forms colonies in perpetually dark places. Uses ultrasonic waves to identify and approach targets.",
+    "emotion": "approval",
+    "emotion_score": 0.0392
+  },
+  {
+    "name": "Magnemite",
+    "poke_type": "Electric",
+    "flavor_text": "Uses anti-gravity to stay suspended. Appears without warning and uses THUNDER WAVE and similar moves.",
+    "emotion": "approval",
+    "emotion_score": 0.0339
+  },
+  {
+    "name": "Weepinbell",
+    "poke_type": "Grass",
+    "flavor_text": "It spits out POISONPOWDER to immobilize the enemy and then finishes it with a spray of ACID.",
+    "emotion": "approval",
+    "emotion_score": 0.0259
+  },
+  {
+    "name": "Scyther",
+    "poke_type": "Bug",
+    "flavor_text": "With ninja-like agility and speed, it can create the illusion that there is more than one.",
+    "emotion": "admiration",
+    "emotion_score": 0.2102
+  },
+  {
+    "name": "Ivysaur",
+    "poke_type": "Grass",
+    "flavor_text": "When the bulb on its back grows large, it appears to lose the ability to stand on its hind legs.",
+    "emotion": "disappointment",
+    "emotion_score": 0.0675
+  }
+]

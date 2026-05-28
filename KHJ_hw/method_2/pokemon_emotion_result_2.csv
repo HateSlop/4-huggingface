@@ -1,0 +1,101 @@
+﻿name,poke_type,flavor_text,emotion,emotion_score
+Staryu,Water,"If its body is torn, it can grow back if the red core remains. The core flashes at midnight.",approval,0.0445
+Flareon,Fire,"When storing thermal energy in its body, its temperature could soar to over 1600 degrees.",approval,0.0787
+Wartortle,Water,"Often hides in water to stalk unwary prey. For swimming fast, it moves its ears to maintain balance.",approval,0.0336
+Magikarp,Water,"In the distant past, it was somewhat stronger than the horribly weak descendants that exist today.",approval,0.2081
+Lickitung,Normal,Its tongue can be extended like a chameleon's. It leaves a tingling sensation when it licks enemies.,approval,0.0353
+Seaking,Water,"In the autumn spawning season, they can be seen swimming powerfully up rivers and creeks.",approval,0.143
+Machoke,Fighting,"Its muscular body is so powerful, it must wear a power save belt to be able to regulate its motions.",admiration,0.8876
+Lapras,Water,A POKéMON that has been over­ hunted almost to extinction. It can ferry people across the water.,approval,0.0287
+Blastoise,Water,A brutal POKéMON with pressurized water jets on its shell. They are used for high speed tackles.,approval,0.0542
+Seadra,Water,Capable of swim­ ming backwards by rapidly flapping its wing-like pectoral fins and stout tail.,approval,0.0595
+Nidoking,Poison,"It uses its powerful tail in battle to smash, constrict, then break the prey's bones.",approval,0.024
+Charmander,Fire,"Obviously prefers hot places. When it rains, steam is said to spout from the tip of its tail.",approval,0.1125
+Drowzee,Psychic,Puts enemies to sleep then eats their dreams. Occasionally gets sick from eating bad dreams.,sadness,0.4515
+Raichu,Electric,Its long tail serves as a ground to protect itself from its own high-voltage power.,approval,0.0803
+Kingler,Water,"The large pincer has 10000 hp of crushing power. However, its huge size makes it unwieldy to use.",disappointment,0.2065
+Snorlax,Normal,"Very lazy. Just eats and sleeps. As its rotund bulk builds, it becomes steadily more slothful.",annoyance,0.1538
+Charmeleon,Fire,"When it swings its burning tail, it elevates the temperature to unbearably high levels.",approval,0.0254
+Ninetales,Fire,Very smart and very vengeful. Grabbing one of its many tails could result in a 1000-year curse.,admiration,0.826
+Golduck,Water,"Often seen swim­ ming elegantly by lake shores. It is often mistaken for the Japanese monster, Kappa.",realization,0.0921
+Horsea,Water,Known to shoot down flying bugs with precision blasts of ink from the surface of the water.,approval,0.0382
+Jigglypuff,Normal,"When its huge eyes light up, it sings a mysteriously soothing melody that lulls its enemies to sleep.",joy,0.3227
+Electabuzz,Electric,"Normally found near power plants, they can wander away and cause major blackouts in cities.",realization,0.0479
+Venusaur,Grass,The plant blooms when it is absorbing solar energy. It stays on the move to seek sunlight.,approval,0.0398
+Spearow,Normal,"It flaps its small wings busily to fly. Using its beak, it searches in grass for prey.",approval,0.0171
+Onix,Rock,"As it grows, the stone portions of its body harden to become similar to a diamond, but colored black.",approval,0.0507
+Hitmonchan,Fighting,"While apparently doing nothing, it fires punches in lightning fast volleys that are impossible to see.",annoyance,0.0417
+Cubone,Ground,"Because it never removes its skull helmet, no one has ever seen this POKéMON's real face.",approval,0.0237
+Shellder,Water,Its hard shell repels any kind of attack. It is vulnerable only when its shell is open.,approval,0.136
+Kangaskhan,Normal,The infant rarely ventures out of its mother's protective pouch until it is 3 years old.,realization,0.0478
+Electrode,Electric,It stores electric energy under very high pressure. It often explodes with little or no provocation.,approval,0.0373
+Pikachu,Electric,"When several of these POKéMON gather, their electricity could build and cause lightning storms.",approval,0.0378
+Persian,Normal,"Although its fur has many admirers, it is tough to raise as a pet because of its fickle meanness.",admiration,0.2356
+Ditto,Normal,Capable of copying an enemy's genetic code to instantly transform itself into a duplicate of the enemy.,approval,0.0975
+Articuno,Ice,A legendary bird POKéMON that is said to appear to doomed people who are lost in icy mountains.,realization,0.0297
+Vaporeon,Water,Lives close to water. Its long tail is ridged with a fin which is often mistaken for a mermaid's.,approval,0.0373
+Bulbasaur,Grass,A strange seed was planted on its back at birth. The plant sprouts and grows with this POKéMON.,approval,0.0228
+Farfetchd,Normal,The sprig of green onions it holds is its weapon. It is used much like a metal sword.,approval,0.0597
+Sandslash,Ground,Curls up into a spiny ball when threatened. It can roll while curled up to attack or escape.,approval,0.029
+Tentacruel,Water,"The tentacles are normally kept short. On hunts, they are extended to ensnare and immobilize prey.",approval,0.045
+Gastly,Ghost,"Almost invisible, this gaseous POKéMON cloaks the target and puts it to sleep without notice.",approval,0.0236
+Meowth,Normal,It washes its face regularly to keep the coin on its forehead spotless. It doesn’t get along with Galarian Meowth.,disapproval,0.1216
+Mr-mime,Psychic,"If interrupted while it is miming, it will slap around the offender with its broad hands.",annoyance,0.0278
+Kakuna,Bug,"Almost incapable of moving, this POKéMON can only harden its shell to protect itself from predators.",approval,0.0471
+Bellsprout,Grass,A carnivorous POKéMON that traps and eats bugs. It uses its root feet to soak up needed moisture.,approval,0.0195
+Nidoran-f,Poison,"Although small, its venomous barbs render this POKéMON dangerous. The female has smaller horns.",fear,0.3199
+Eevee,Normal,Its genetic code is irregular. It may mutate if it is exposed to radiation from element STONEs.,approval,0.0729
+Charizard,Fire,Spits fire that is hot enough to melt boulders. Known to cause forest fires unintentionally.,approval,0.0626
+Gengar,Ghost,"Under a full moon, this POKéMON likes to mimic the shadows of people and laugh at their fright.",amusement,0.354
+Starmie,Water,Its central core glows with the seven colors of the rainbow. Some people value the core as a gem.,admiration,0.3901
+Hitmonlee,Fighting,"When in a hurry, its legs lengthen progressively. It runs smoothly with extra long, loping strides.",approval,0.3551
+Geodude,Rock,"Found in fields and mountains. Mistaking them for boulders, people often step or trip on them.",approval,0.0577
+Grimer,Poison,Appears in filthy areas. Thrives by sucking up polluted sludge that is pumped out of factories.,disgust,0.4145
+Weedle,Bug,"Often found in forests, eating leaves. It has a sharp venomous stinger on its head.",approval,0.0336
+Hypno,Psychic,"When it locks eyes with an enemy, it will use a mix of PSI moves such as HYPNOSIS and CONFUSION.",approval,0.025
+Cloyster,Water,"When attacked, it launches its horns in quick volleys. Its innards have never been seen.",approval,0.0354
+Mew,Psychic,So rare that it is still said to be a mirage by many experts. Only a few people have seen it worldwide.,disapproval,0.128
+Primeape,Fighting,Always furious and tenacious to boot. It will not abandon chasing its quarry until it is caught.,anger,0.0846
+Pinsir,Bug,"If it fails to crush the victim in its pincers, it will swing it around and toss it hard.",approval,0.0163
+Dewgong,Water,Stores thermal energy in its body. Swims at a steady 8 knots even in intensely cold waters.,approval,0.038
+Parasect,Bug,A host-parasite pair in which the parasite mushroom has taken over the host bug. Prefers damp places.,approval,0.0325
+Dugtrio,Ground,A team of DIGLETT triplets. It triggers huge earthquakes by burrowing 60 miles underground.,approval,0.0373
+Muk,Poison,"Thickly covered with a filthy, vile sludge. It is so toxic, even its footprints contain poison.",disgust,0.8022
+Dragonair,Dragon,A mystical POKéMON that exudes a gentle aura. Has the ability to change climate conditions.,approval,0.3888
+Magneton,Electric,Formed by several MAGNEMITEs linked together. They frequently appear when sunspots flare up.,approval,0.0314
+Paras,Bug,Burrows to suck tree roots. The mushrooms on its back grow by draw­ ing nutrients from the bug host.,approval,0.0188
+Rattata,Normal,"Bites anything when it attacks. Small and very quick, it is a common sight in many places.",approval,0.2384
+Seel,Water,The protruding horn on its head is very hard. It is used for bashing through thick ice.,approval,0.0537
+Marowak,Ground,The bone it holds is its key weapon. It throws the bone skillfully like a boomerang to KO targets.,admiration,0.3157
+Victreebel,Grass,"Said to live in huge colonies deep in jungles, although no one has ever returned from there.",realization,0.0533
+Fearow,Normal,"With its huge and magnificent wings, it can keep aloft without ever having to land for rest.",admiration,0.7817
+Golem,Rock,Its boulder-like body is extremely hard. It can easily withstand dynamite blasts without damage.,approval,0.3784
+Poliwag,Water,Its newly grown legs prevent it from running. It appears to prefer swimming than trying to stand.,disapproval,0.0502
+Machop,Fighting,Loves to build its muscles. It trains in all styles of martial arts to become even stronger.,love,0.9047
+Slowpoke,Water,Incredibly slow and dopey. It takes 5 seconds for it to feel pain when under attack.,annoyance,0.2906
+Tentacool,Water,Drifts in shallow seas. Anglers who hook them by accident are often punished by its stinging acid.,annoyance,0.0561
+Tauros,Normal,"When it targets an enemy, it charges furiously while whipping its body with its long tails.",approval,0.0276
+Mewtwo,Psychic,It was created by a scientist after years of horrific gene splicing and DNA engineering experiments.,fear,0.0923
+Sandshrew,Ground,Burrows deep underground in arid locations far from water. It only emerges to hunt for food.,approval,0.037
+Slowbro,Water,The SHELLDER that is latched onto SLOWPOKE's tail is said to feed on the host's left over scraps.,approval,0.0159
+Jolteon,Electric,It accumulates negative ions in the atmosphere to blast out 10000- volt lightning bolts.,approval,0.0177
+Moltres,Fire,Known as the legendary bird of fire. Every flap of its wings creates a dazzling flash of flames.,admiration,0.9058
+Graveler,Rock,Rolls down slopes to move. It rolls over any obstacle without slowing or changing its direction.,approval,0.0225
+Metapod,Bug,"This POKéMON is vulnerable to attack while its shell is soft, exposing its weak and tender body.",fear,0.0322
+Haunter,Ghost,"Because of its ability to slip through block walls, it is said to be from an­ other dimension.",approval,0.1163
+Nidorina,Poison,The female's horn develops slowly. Prefers physical attacks such as clawing and biting.,approval,0.0494
+Kadabra,Psychic,It emits special alpha waves from its body that induce headaches just by being close by.,approval,0.0572
+Mankey,Fighting,Extremely quick to anger. It could be docile one moment then thrashing away the next instant.,anger,0.2423
+Voltorb,Electric,"Usually found in power plants. Easily mistaken for a POKé BALL, they have zapped many people.",approval,0.045
+Oddish,Grass,"During the day, it keeps its face buried in the ground. At night, it wanders around sowing its seeds.",approval,0.0322
+Pidgeot,Normal,"When hunting, it skims the surface of water at high speed to pick off unwary prey such as MAGIKARP.",approval,0.0373
+Wigglytuff,Normal,"The body is soft and rubbery. When angered, it will suck in air and inflate itself to an enormous size.",approval,0.0378
+Omanyte,Rock,"Although long extinct, in rare cases, it can be genetically resurrected from fossils.",approval,0.1321
+Psyduck,Water,"While lulling its enemies with its vacant look, this wily POKéMON will use psychokinetic powers.",approval,0.0674
+Ponyta,Fire,Its hooves are 10 times harder than diamonds. It can trample anything completely flat in little time.,approval,0.0759
+Rhydon,Ground,"Protected by an armor-like hide, it is capable of living in molten lava of 3,600 degrees.",approval,0.1989
+Zubat,Poison,Forms colonies in perpetually dark places. Uses ultrasonic waves to identify and approach targets.,approval,0.0392
+Magnemite,Electric,Uses anti-gravity to stay suspended. Appears without warning and uses THUNDER WAVE and similar moves.,approval,0.0339
+Weepinbell,Grass,It spits out POISONPOWDER to immobilize the enemy and then finishes it with a spray of ACID.,approval,0.0259
+Scyther,Bug,"With ninja-like agility and speed, it can create the illusion that there is more than one.",admiration,0.2102
+Ivysaur,Grass,"When the bulb on its back grows large, it appears to lose the ability to stand on its hind legs.",disappointment,0.0675
